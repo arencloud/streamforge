@@ -172,6 +172,7 @@ spec:
       ports:
         - {protocol: TCP, port: 9404}
         - {protocol: TCP, port: 8080}
+        - {protocol: TCP, port: 15020}
 {{- end }}
 ---
 {{- if .Values.mesh.enabled }}
